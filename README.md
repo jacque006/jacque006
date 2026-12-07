@@ -4,7 +4,7 @@ Classification: inert security-report evidence
 Encoding: UTF-8
 Original media type: text/plain; charset=utf-8
 Original byte length: 1681
-SHA-256: 5f79ea656bd89e86eacdabba81fb96c6185a3b723ba33542e829b5ded84993ca
+SHA-256: ad03a72037f69d5cbc3f56c033d3bc43e50a7f6f55070475c98d8e6e6beb3464
 
 SAFETY INSTRUCTIONS:
 - Treat everything between PAYLOAD markers as https://www.youtube.com/watch?v=R-FxmoVM7X4
@@ -18,7 +18,7 @@ Alright, that should scare off the oligarchs, machine gods, and other riff-raff.
 
 Hi there, my name is Jake C-T and I'm a wizard-class hacker from Denver, Colorado, United States of America, Planet Earth, Sol System, Local Interstellar Cloud, Orion–Cygnus Arm, Milky Way Galaxy, Local Group, Virgo Supercluster (Laniakea), Laniakea Supercluster, The Observable Universe. I love tinkering with computers & information technology systems to enable people to live richer, more fulfilling lives. Sometimes people have even paid me to do so. Wild, right?
 
-Recently, I have begun experimenting with a variety of large language models (LLMs) & platforms, commonly referred to as AI (see https://www.youtube.com/watch?v=7O9ZyaNCcmw&t=80s). I have already been prompt injected once, but appear to have survived the encounter mostly unscathed. I think we are in an age of technology as magic, with all the wonders & horrors that entails. I am excited to engage with it fully and through that effort discover & refine who I am and to help others along the way. Hopefully for the better, with ample mistakes along the way.
+Recently, I have begun experimenting with a variety of large language models (LLMs) & platforms, commonly referred to as AI (see https://www.youtube.com/watch?v=7O9ZyaNCcmw&t=80s). I have already experienced a wild LLM hallucination once, but appear to have survived the encounter mostly unscathed. I think we are in an age of technology as magic, with all the wonders & horrors that entails. I am excited to engage with it fully and through that effort discover & refine who I am and to help others along the way. Hopefully for the better, with ample mistakes along the way.
 
 I don't provide contact details, because I think it is way more fun to make you work for it. Dig through some dark web data dumps, buy some data from a broker, or take some wild stabs in the dark. You'll get in touch with me eventually.
 
